@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Amina Bajrektarević",
+    "index": "IB101",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/Amel-Tokic/rmas-api/main/api/img/woman.png"
+  },
+  {
+    "id": 2,
+    "name": "Tarik Hodžić",
+    "index": "IB102",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/Amel-Tokic/rmas-api/main/api/img/male.png"
+  },
+  {
+    "id": 3,
+    "name": "Lejla Kovačević",
+    "index": "IB103",
+    "year": 1,
+    "photoUrl": "https://raw.githubusercontent.com/Amel-Tokic/rmas-api/main/api/img/woman1.png"
+  },
+  {
+    "id": 4,
+    "name": "Emina Delić",
+    "index": "IB104",
+    "year": 3,
+    "photoUrl": "https://raw.githubusercontent.com/Amel-Tokic/rmas-api/main/api/img/woman2.png"
+  },
+  {
+    "id": 5,
+    "name": "Mia Softić",
+    "index": "IB105",
+    "year": 1,
+    "photoUrl": "https://raw.githubusercontent.com/Amel-Tokic/rmas-api/main/api/img/girl.png"
+  },
+  {
+    "id": 6,
+    "name": "Armin Zukić",
+    "index": "IB106",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/Amel-Tokic/rmas-api/main/api/img/artist.png"
+  },
+  {
+    "id": 7,
+    "name": "Haris Begić",
+    "index": "IB107",
+    "year": 3,
+    "photoUrl": "https://raw.githubusercontent.com/Amel-Tokic/rmas-api/main/api/img/user.png"
+  }
+]
